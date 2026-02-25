@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dave | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2 class="brand">Dave</h2>
+  <div class="link-container">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="hero">
+  <img src="profile.jpg" class="profile">
+  <h1>Hello, I'm Dave Encarnacion</h1>
+  <p class="subtitle">Computer Science Student</p>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <div class="card">
+    <p style="text-align:center;">
+      Developing solutions through code, creativity, and modern technologies.
+    </p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>My Projects</h2>
+
+  <div class="grid">
+
+    <div class="card" onclick="openES()">
+      Embedded Systems
+    </div>
+
+    <div class="card" onclick="openMM()">
+      Multimedia
+    </div>
+
+    <div class="card" onclick="openAP()">
+      Art App
+    </div>
+
+    <div class="card" onclick="openCW()">
+      Contemporary World
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <div class="grid">
+    <div class="box">Email: Encarnacionjamesdave@gmail.com</div>
+    <div class="box">Phone: 09517614964</div>
+  </div>
+</section>
+
+<!-- ===== MODALS ===== -->
+
+<!-- Embedded Systems -->
+<div id="web" class="modal">
+  <span class="close" onclick="closeModal('web')">&times;</span>
+  <div class="modal-content">
+    <img src="es1.jpg">
+  </div>
+</div>
+
+<!-- Multimedia -->
+<div id="multiMM" class="modal">
+  <span class="close" onclick="closeMM()">&times;</span>
+  <div class="modal-content">
+    <img src="em1.jpg">
+    <img src="em2.jpg">
+    <img src="em3.jpg">
+  </div>
+</div>
+
+<!-- Art App -->
+<div id="ml" class="modal">
+  <span class="close" onclick="closeModal('ml')">&times;</span>
+  <div class="modal-content">
+    <img src="art1.jpg">
+    <img src="art2.jpg">
+  </div>
+</div>
+
+<!-- Contemporary World -->
+<div id="media" class="modal">
+  <span class="close" onclick="closeModal('media')">&times;</span>
+  <div class="modal-content">
+    <img src="cw1.jpg">
+    <img src="cw2.jpg">
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Dave Encarnacion | Portfolio
+</footer>
+
+<!-- JS FILE -->
+<script src="script.js"></script>
+
+</body>
+</html>
